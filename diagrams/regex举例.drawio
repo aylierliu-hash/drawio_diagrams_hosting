@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="akJJf02kOVHq68-PgGIF">
-    <mxGraphModel dx="1857" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2320" dy="890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -106,7 +106,7 @@
           <mxGeometry height="60" width="126" x="144" y="610" as="geometry" />
         </mxCell>
         <mxCell id="T8f6Au7CiK-4CIyT1htE-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="返回捕获组结果" vertex="1">
-          <mxGeometry height="60" width="120" x="480" y="610" as="geometry" />
+          <mxGeometry height="60" width="120" x="439" y="610" as="geometry" />
         </mxCell>
         <mxCell id="T8f6Au7CiK-4CIyT1htE-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="返回匹配开始和结束的索引" vertex="1">
           <mxGeometry height="60" width="120" x="770" y="610" as="geometry" />
@@ -226,6 +226,45 @@
         </mxCell>
         <mxCell id="T8f6Au7CiK-4CIyT1htE-94" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;autosizeText=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;fontSize=12;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;" value="注意这里只有有括号（）&lt;br&gt;才能有捕获组的概念&lt;br&gt;&lt;br&gt;否则只能调用&lt;span&gt;group()&lt;br&gt;等价于group(0)&lt;/span&gt;" vertex="1">
           <mxGeometry height="150" width="150" x="680" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#EA6B66;align=center;verticalAlign=middle;rounded=0;" value="报错" vertex="1">
+          <mxGeometry height="30" width="60" x="513" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#97D077;align=center;verticalAlign=middle;rounded=0;" value="123" vertex="1">
+          <mxGeometry height="30" width="60" x="587" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#FFB570;align=center;verticalAlign=middle;rounded=0;" value="123" vertex="1">
+          <mxGeometry height="30" width="60" x="373" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#67AB9F;align=center;verticalAlign=middle;rounded=0;" value="123" vertex="1">
+          <mxGeometry height="30" width="60" x="443" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#FFB570;align=center;verticalAlign=middle;rounded=0;" value="123" vertex="1">
+          <mxGeometry height="30" width="60" x="373" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#67AB9F;align=center;verticalAlign=middle;rounded=0;" value="123" vertex="1">
+          <mxGeometry height="30" width="60" x="443" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#67AB9F;align=center;verticalAlign=middle;rounded=0;" value="456" vertex="1">
+          <mxGeometry height="30" width="60" x="443" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#67AB9F;align=center;verticalAlign=middle;rounded=0;" value="456" vertex="1">
+          <mxGeometry height="30" width="60" x="443" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#EA6B66;align=center;verticalAlign=middle;rounded=0;" value="报错" vertex="1">
+          <mxGeometry height="30" width="60" x="820" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#97D077;align=center;verticalAlign=middle;rounded=0;" value="0-3" vertex="1">
+          <mxGeometry height="30" width="60" x="894" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#FFB570;align=center;verticalAlign=middle;rounded=0;" value="3-6" vertex="1">
+          <mxGeometry height="30" width="60" x="680" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#67AB9F;align=center;verticalAlign=middle;rounded=0;" value="0-3" vertex="1">
+          <mxGeometry height="30" width="60" x="750" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="PVGdix15K_h7Yijc7Se6-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#67AB9F;align=center;verticalAlign=middle;rounded=0;" value="6-9" vertex="1">
+          <mxGeometry height="30" width="60" x="750" y="790" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
