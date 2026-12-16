@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="TSIyXiGk0rdpvAkN9b5T">
-    <mxGraphModel dx="732" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="500" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -54,6 +54,9 @@
         </mxCell>
         <mxCell id="GWgt4oLugdZdyaL0Bj3j-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="没有启动类，提供其他程序使用的类和方法&lt;div&gt;例如第三方工具库&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="247" x="513" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="RhMWrqLR5OduSLT0RPzE-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="记录jar的信息" vertex="1">
+          <mxGeometry height="35" width="96.5" x="520" y="270" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
